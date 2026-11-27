@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { MotionConfig } from 'motion/react';
+import CopyGuard from './CopyGuard';
 
 /**
  * Jinke phone/computer mein "reduce motion" on hai, unke liye animations halke ho jaate hain.
@@ -17,6 +18,7 @@ export default function Providers({ children }) {
 
   return (
     <MotionConfig key={full ? 'full' : 'user'} reducedMotion={full ? 'never' : 'user'}>
+      <CopyGuard />
       {children}
     </MotionConfig>
   );

@@ -4,7 +4,7 @@ import Icon from './Icons';
 const COLUMNS = [
   ['PRODUCT', [['Home', '#top'], ['For business', '#owners'], ['Pricing', '#pricing'], ['About & contact', '#faq']]],
   ['FOR BUSINESSES', [['List your shop', '#pricing'], ['Promotion plans', '#'], ['Vendor login', SITE.links.shopLogin], ['Become an agent', '#agent'], ['Invoices & GST', '#']]],
-  ['FOR CUSTOMERS', [['Search shops', '#customers'], ['Offers & News', '#customers'], ['Categories', '#customers'], ['Download the app', '#download']]],
+  ['FOR CUSTOMERS', [['Search shops', '#customers'], ['Offers & News', '#customers'], ['Categories', '#customers'], ['Download the app', '#download'], ['Brochures', '#brochures']]],
   ['LEGAL', [['Terms of service', '#'], ['Privacy policy', '#'], ['Refund policy', '#'], ['Contact support', `mailto:${SITE.contact.email}`]]],
 ];
 

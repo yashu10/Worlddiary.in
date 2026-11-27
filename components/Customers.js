@@ -18,7 +18,7 @@ export default function Customers() {
           {STEPS.map((s, i) => (
             <li key={s.screen}>
               <Reveal delay={i * 0.18} y={70} className="step">
-                <Phone screen={s.screen} nav={s.nav} autoScroll={s.autoScroll} alt={`App screen: ${s.title}`} />
+                <Phone screen={s.screen} nav={s.nav} autoScroll={s.autoScroll} alt={`World Diary app screen: ${s.title.toLowerCase()}`} />
                 <span className="chip chip-line step-chip">STEP {i + 1}</span>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>

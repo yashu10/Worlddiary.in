@@ -7,17 +7,12 @@ import Icon from './Icons';
 import Phone from './Phone';
 import StoreButtons from './StoreButtons';
 
-const rise = (delay) => ({
-  initial: { opacity: 0, y: 28 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay, ease: EASE },
-});
+const delay = (s) => ({ animationDelay: `${s}s` });
 
 function Words({ text, from, className }) {
   return text.split(' ').map((w, i) => (
     <span className="word" key={w + i}>
-      <motion.span className={className} initial={{ y: '110%' }} animate={{ y: 0 }}
-        transition={{ duration: 0.9, delay: from + i * 0.08, ease: EASE }}>{w}</motion.span>{' '}
+      <span className={`word-in ${className || ''}`} style={delay(from + i * 0.08)}>{w}</span>{' '}
     </span>
   ));
 }
@@ -42,29 +37,27 @@ export default function Hero() {
     <section className="hero" id="top" ref={ref} onPointerMove={tilt} onPointerLeave={() => { mx.set(0); my.set(0); }}>
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <motion.p className="eyebrow reveal" {...rise(0.05)}>YOUR LOCAL SHOP DIARY · {SITE.city.toUpperCase()}</motion.p>
-          <h1 aria-label="Find a trusted shop near you.">
-            <span aria-hidden="true">
-              <Words text="Find a trusted" from={0.15} /><br />
-              <Words text="shop" from={0.4} /><Words text="near you." from={0.48} className="gold-text" />
-            </span>
+          <p className="eyebrow rise" style={delay(0.05)}>YOUR LOCAL SHOP DIARY · {SITE.city.toUpperCase()}</p>
+          <h1>
+            <Words text="Find a trusted" from={0.1} /><br />
+            <Words text="shop" from={0.34} /><Words text="near you." from={0.42} className="gold-text" />
           </h1>
-          <motion.p className="lead reveal" {...rise(0.65)}>
+          <p className="lead rise" style={delay(0.4)}>
             Search by area and category, see today’s offers, and call or WhatsApp the shop directly.
-          </motion.p>
-          <motion.div className="reveal" {...rise(0.78)}><StoreButtons /></motion.div>
-          <motion.a className="owner-link reveal" href="#owners" {...rise(0.9)}>
+          </p>
+          <div className="rise" style={delay(0.5)}><StoreButtons /></div>
+          <a className="owner-link rise" style={delay(0.6)} href="#owners">
             Own a shop? List it on World Diary <span>→</span>
-          </motion.a>
+          </a>
         </div>
 
         <motion.div className="hero-visual" style={{ y: phoneY }}>
           <div className="glow" />
           <span className="ring ring-1" /><span className="ring ring-2" />
           <motion.div className="hero-tilt" style={{ rotateX, rotateY }}
-            initial={{ opacity: 0, y: 90 }} animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 60 }} animate={{ y: 0 }}
             transition={{ duration: 1.1, delay: 0.3, ease: EASE }}>
-            <Phone screen="home" alt="World Diary app home screen" className="phone-hero" />
+            <Phone screen="home" alt="World Diary app home screen showing shop categories in Ahmedabad" className="phone-hero" priority />
           </motion.div>
           <motion.div className="float float-1" initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 1.2, duration: 0.7, ease: EASE }}>
             <div className="float-card bob">

@@ -39,3 +39,12 @@ npm start
 - Footer ke social, Terms, Privacy aur Refund links abhi khali hain.
 - FAQ ke sawaal 2 se 5 ke jawab aur agent ki jaankari draft hai, confirm karein.
 - App screens mein sample data hai.
+
+## SEO, AEO aur GEO
+
+- Title, description aur structured data: `lib/seo.js`
+- `sitemap.xml`, `robots.txt`, `llms.txt` apne aap bante hain.
+- Domain: default `https://worlddiary.in`. Badalne ke liye `NEXT_PUBLIC_SITE_URL` set karein.
+- **Vercel par site default se search engines mein nahi aati** (preview ke liye). Agar Vercel wali site hi asli site banani ho, to `ALLOW_INDEXING=true` set karke dobara deploy karein.
+- Apne server par build karne par indexing chalu rehti hai. Staging server par `ALLOW_INDEXING=false` set karein.
+- Content badlein to `lib/site.js` mein `updated` tareekh bhi badlein.

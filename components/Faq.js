@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'motion/react';
 import { FAQS, SITE } from '@/lib/site';
 import { Heading, Reveal } from './Motion';
 
@@ -19,14 +19,10 @@ export default function Faq() {
                   {q}<span className={`plus ${open === i ? 'is-open' : ''}`} />
                 </button>
               </h3>
-              <AnimatePresence initial={false}>
-                {open === i && (
-                  <motion.div id={`faq-${i}`} className="faq-answer" initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.35 }}>
-                    <p>{a}</p>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <motion.div id={`faq-${i}`} className="faq-answer" initial={false} aria-hidden={open !== i}
+                animate={open === i ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }} transition={{ duration: 0.35 }}>
+                <p>{a}</p>
+              </motion.div>
             </div>
           ))}
         </Reveal>

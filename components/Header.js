@@ -33,6 +33,7 @@ export default function Header() {
             <div className="wrap">
               {NAV.map(([label, id]) => <a key={id} href={`#${id}`} onClick={() => setOpen(false)}>{label}</a>)}
               <a href="#agent" onClick={() => setOpen(false)}>Become an agent</a>
+              <a href="#brochures" onClick={() => setOpen(false)}>Brochures</a>
               <a className="btn btn-gold" href="#download" onClick={() => setOpen(false)}>Download app</a>
               <a className="btn btn-ghost" href={SITE.links.shopLogin}>Shop login</a>
             </div>

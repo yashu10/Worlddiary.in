@@ -2,6 +2,7 @@
 import { SITE, AGENT_LEVELS } from '@/lib/site';
 import { Reveal, spotlight } from './Motion';
 import Icon from './Icons';
+import DownloadButton from './DownloadButton';
 
 export default function Agent() {
   const { email, phone } = SITE.contact;
@@ -23,7 +24,9 @@ export default function Agent() {
             </div>
             <p className="agent-contact">{phone} · {email}</p>
             {SITE.links.agentBrochure && (
-              <a className="agent-brochure" href={SITE.links.agentBrochure} download>Download agent brochure (PDF) <span>↓</span></a>
+              <DownloadButton file={SITE.links.agentBrochure} label="Download agent brochure" className="agent-brochure">
+                Download agent brochure (PDF)
+              </DownloadButton>
             )}
           </Reveal>
           <ol className="agent-levels">

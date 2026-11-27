@@ -7,8 +7,10 @@ import Owners from '@/components/Owners';
 import Pricing from '@/components/Pricing';
 import Verify from '@/components/Verify';
 import Agent from '@/components/Agent';
+import About from '@/components/About';
 import Faq from '@/components/Faq';
 import Download from '@/components/Download';
+import Brochures from '@/components/Brochures';
 import Footer from '@/components/Footer';
 
 export default function Page() {
@@ -23,8 +25,10 @@ export default function Page() {
         <Pricing />
         <Verify />
         <Agent />
+        <About />
         <Faq />
         <Download />
+        <Brochures />
       </main>
       <Footer />
     </Providers>
