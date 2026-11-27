@@ -276,7 +276,6 @@ h2 { font-size: clamp(31px, 3.6vw, 46px); letter-spacing: -0.025em; }
 .agent-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .agent-actions .btn { gap: 10px; padding-inline: 24px; }
 .agent-contact { margin-top: 12px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
-.agent-brochure { margin-top: 24px; }
 .agent-levels { position: relative; }
 .agent h2 { margin-block: 14px 18px; }
 .agent-lead { color: var(--muted); font-size: 17px; max-width: 480px; }

@@ -35,7 +35,7 @@ export default function Header() {
               <a href="#agent" onClick={() => setOpen(false)}>Become an agent</a>
               <a href="#brochures" onClick={() => setOpen(false)}>Brochures</a>
               <a className="btn btn-gold" href="#download" onClick={() => setOpen(false)}>Download app</a>
-              <a className="btn btn-ghost" href={SITE.links.shopLogin}>Shop login</a>
+              <a className="btn btn-ghost" href={SITE.links.shopLogin} onClick={() => setOpen(false)}>Shop login</a>
             </div>
           </motion.nav>
         )}
