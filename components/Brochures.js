@@ -5,10 +5,10 @@ import DownloadButton from './DownloadButton';
 
 export default function Brochures() {
   return (
-    <section className="section section-alt" id="brochures">
+    <section className="section section-alt brochure-section" id="brochures">
       <div className="wrap">
         <Heading eyebrow="BROCHURES" title="Read or share our brochures."
-          sub="Two pages each. Open the PDF in your browser or download it." />
+          sub="Two pages each. Download the PDF or just view it." />
         <ul className="brochures">
           {BROCHURES.map((b, i) => (
             <li key={b.id}>
@@ -18,14 +18,16 @@ export default function Brochures() {
                     <img src={`/brochures/${b.id}.webp`} alt={`Cover of the World Diary brochure ${b.title.toLowerCase()}`}
                       width="640" height="906" loading="lazy" decoding="async" />
                   </a>
-                  <h3>{b.title}</h3>
-                  <p>{b.text}</p>
-                  <div className="brochure-actions">
-                    <DownloadButton file={b.file} label={`Download ${b.title} brochure`}>Download PDF</DownloadButton>
-                    <a className="btn btn-ghost" href={b.file} target="_blank" rel="noopener"
-                      aria-label={`View ${b.title} brochure (PDF, opens in a new tab)`}>View only</a>
+                  <div className="brochure-body">
+                    <h3>{b.title}</h3>
+                    <p>{b.text}</p>
+                    <div className="brochure-actions">
+                      <DownloadButton file={b.file} label={`Download ${b.title} brochure`}>Download</DownloadButton>
+                      <a className="btn btn-ghost" href={b.file} target="_blank" rel="noopener"
+                        aria-label={`View ${b.title} brochure (PDF, opens in a new tab)`}>View</a>
+                    </div>
+                    <small>PDF · {b.size}</small>
                   </div>
-                  <small>PDF · {b.size}</small>
                 </article>
               </Reveal>
             </li>
