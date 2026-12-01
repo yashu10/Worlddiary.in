@@ -28,8 +28,6 @@
 .reg-card h2 { color: var(--gold2); font-size: 11px; font-weight: 700; letter-spacing: 0.18em; }
 .reg-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
 
-.reg-demo { padding: 11px 16px; border-radius: 14px; background: #fee19514; border: 1px dashed #fee19580; color: var(--gold1); font-size: 13px; line-height: 1.5; }
-
 .reg-needs { list-style: none; counter-reset: need; display: grid; gap: 12px; margin-top: 12px; }
 .reg-needs li { counter-increment: need; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 600; }
 .reg-needs li::before { content: counter(need); display: grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: 8px; background: var(--goldfaint); border: 1px solid var(--goldline); color: var(--gold1); font-size: 12px; font-weight: 700; }

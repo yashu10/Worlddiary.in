@@ -148,12 +148,6 @@ export default function Registration() {
 
   return (
     <main className="reg-main" ref={root}>
-      {DEMO && (
-        <p className="reg-demo" role="note">
-          <b>Preview only.</b> No OTP email is sent, no money is taken and nothing is saved. To list your shop now, call {SITE.contact.phone}.
-        </p>
-      )}
-
       {step >= 1 && step <= 5 && (
         <nav className="reg-stepper" aria-label="Registration steps">
           <ol>
