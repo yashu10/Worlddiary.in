@@ -40,6 +40,14 @@ npm start
 - FAQ ke sawaal 2 se 5 ke jawab aur agent ki jaankari draft hai, confirm karein.
 - App screens mein sample data hai.
 
+## Shop self-registration (`/register`)
+
+5 step ka form: login details (email OTP), basic information, contact, address, review aur payment.
+
+**Abhi ye sirf preview (demo) hai.** OTP email nahi jata, payment nahi katta, aur data save nahi hota. Asli system jodne ke liye `lib/registration.js` ke teen functions apne server se jodein aur `DEMO = false` karein. Server par zaroori baatein usi file mein likhi hain.
+
+Admin review panel is public website mein nahi hai. Use login wale alag admin system mein banayein.
+
 ## SEO, AEO aur GEO
 
 - Title, description aur structured data: `lib/seo.js`

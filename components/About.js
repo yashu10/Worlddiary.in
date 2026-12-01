@@ -5,7 +5,7 @@ export default function About() {
   const facts = [
     ['City', `${SITE.city}, Gujarat`],
     ['For customers', 'Free to find shops, see offers, write reviews and save shops'],
-    ['For shop owners', `Shop Plan ₹${SITE.price} per month ${SITE.gstNote}`],
+    ['For shop owners', `Shop Plan ₹${SITE.price} per year ${SITE.gstNote}`],
     ['App', 'Available on Google Play for Android'],
     ['Company', SITE.contact.company],
   ];

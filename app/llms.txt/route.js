@@ -21,8 +21,9 @@ Last updated: ${SITE.updated}
 ${list(CATEGORIES)}
 
 ## For shop owners
-- Shop Plan: ₹${SITE.price} per month ${SITE.gstNote}.
+- Shop Plan: ₹${SITE.price} per year ${SITE.gstNote}.
 ${list(SHOP_FEATURES)}
+- Self-registration (preview): ${SITE.url}/register
 
 ## Agents
 ${AGENT_LEVELS.map(([, title, what]) => `- ${title}: ${what}`).join('\n')}

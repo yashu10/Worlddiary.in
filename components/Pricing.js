@@ -13,7 +13,7 @@ export default function Pricing() {
           <div className="plan">
             <div className="plan-price">
               <h3>Shop Plan</h3>
-              <p><strong><CountUp to={SITE.price} prefix="₹" /></strong> / month</p>
+              <p><strong><CountUp to={SITE.price} prefix="₹" /></strong> / year</p>
               <p className="gst">{SITE.gstNote}</p>
               <a className="btn btn-gold btn-lg" href={SITE.links.listShop}>List your shop</a>
             </div>

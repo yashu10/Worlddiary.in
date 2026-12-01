@@ -15,10 +15,10 @@ export default function Owners() {
             <FeatureList />
             <div className="price-box">
               <p className="eyebrow">PLAN PRICE</p>
-              <p className="price-sm"><CountUp to={SITE.price} prefix="₹" /> / month</p>
+              <p className="price-sm"><CountUp to={SITE.price} prefix="₹" /> / year</p>
               <p className="gst">{SITE.gstNote}</p>
             </div>
-            <a className="btn btn-gold btn-lg" href="#pricing">List your shop</a>
+            <a className="btn btn-gold btn-lg" href={SITE.links.listShop}>List your shop</a>
           </Reveal>
           <Reveal className="owners-visual" delay={0.2} y={90}>
             <Phone screen="dashboard" alt="Shop owner dashboard" className="phone-dash" />
