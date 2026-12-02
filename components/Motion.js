@@ -30,6 +30,20 @@ export function Heading({ eyebrow, title, sub, left }) {
   );
 }
 
+/** Apne aap chalne wali animations: "reduce motion" on ho to band (?motion=full se chalu). */
+export function useAllowMotion() {
+  const prefersReduce = useReducedMotion();
+  const [allow, setAllow] = useState(false);
+
+  useEffect(() => {
+    // ?motion=full wala nishaan Providers lagata hai, isliye ek pal baad padhte hain
+    const t = setTimeout(() => setAllow(!prefersReduce || document.documentElement.dataset.motion === 'full'), 0);
+    return () => clearTimeout(t);
+  }, [prefersReduce]);
+
+  return allow;
+}
+
 /** Number 0 se value tak ginta hai. */
 export function CountUp({ to, prefix = '' }) {
   const ref = useRef(null);

@@ -6,6 +6,7 @@ import { EASE } from './Motion';
 import Icon from './Icons';
 import Phone from './Phone';
 import StoreButtons from './StoreButtons';
+import Rotator from './Rotator';
 
 const delay = (s) => ({ animationDelay: `${s}s` });
 
@@ -38,9 +39,13 @@ export default function Hero() {
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <p className="eyebrow rise" style={delay(0.05)}>YOUR LOCAL SHOP DIARY · {SITE.city.toUpperCase()}</p>
-          <h1>
-            <Words text="Find a trusted" from={0.1} /><br />
-            <Words text="shop" from={0.34} /><Words text="near you." from={0.42} className="gold-text" />
+          {/* Search aur screen reader ke liye heading hamesha ek hi rehti hai */}
+          <h1 aria-label="Find a trusted shop near you.">
+            <span aria-hidden="true">
+              <Words text="Find a trusted" from={0.1} /><br />
+              <Rotator /><br />
+              <Words text="near you." from={0.42} className="gold-text" />
+            </span>
           </h1>
           <p className="lead rise" style={delay(0.4)}>
             Search by area and category, see today’s offers, and call or WhatsApp the shop directly.
