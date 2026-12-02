@@ -10,10 +10,10 @@ const COLUMNS = [
 
 export default function Footer({ base = '' }) {
   const to = (href) => (href.startsWith('#') && href.length > 1 ? base + href : href);
-  const { company, email, phone, office } = SITE.contact;
+  const { company, email, phone, phone2, office } = SITE.contact;
   const contacts = [
     ['mail', 'SUPPORT', <a href={`mailto:${email}`}>{email}</a>],
-    ['call', 'PHONE', <a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a>],
+    ['call', 'PHONE', <span className="phones">{[phone, phone2].map((n) => <a key={n} href={`tel:${n.replace(/\s/g, '')}`}>{n}</a>)}</span>],
     ['pin', company.toUpperCase(), office],
   ];
 

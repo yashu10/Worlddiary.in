@@ -4,7 +4,7 @@ import { Reveal, spotlight } from './Motion';
 import Icon from './Icons';
 
 export default function Agent() {
-  const { email, phone } = SITE.contact;
+  const { email, phone, phone2 } = SITE.contact;
   const mail = `mailto:${email}?subject=${encodeURIComponent('Application: World Diary agent')}`;
 
   return (
@@ -21,7 +21,7 @@ export default function Agent() {
               <a className="btn btn-gold btn-lg" href={`tel:${phone.replace(/\s/g, '')}`}><Icon name="call" size={18} />Call to apply</a>
               <a className="btn btn-ghost btn-lg" href={mail}><Icon name="mail" size={18} />Email to apply</a>
             </div>
-            <p className="agent-contact">{phone} · {email}</p>
+            <p className="agent-contact"><a href={`tel:${phone.replace(/\s/g, '')}`}>{phone}</a> · <a href={`tel:${phone2.replace(/\s/g, '')}`}>{phone2}</a> · {email}</p>
           </Reveal>
           <ol className="agent-levels">
             {AGENT_LEVELS.map(([icon, title, text], i) => (
