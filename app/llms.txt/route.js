@@ -4,7 +4,7 @@ import { SITE, FAQS, SHOP_FEATURES, CATEGORIES, AGENT_LEVELS } from '@/lib/site'
 export const dynamic = 'force-static';
 
 export function GET() {
-  const { company, email, phone, phone2, office } = SITE.contact;
+  const { company, email, phone, office } = SITE.contact;
   const list = (items) => items.map((x) => `- ${x}`).join('\n');
 
   const text = `# World Diary
@@ -34,7 +34,7 @@ ${FAQS.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
 ## Company
 - Name: ${company}
 - Address: ${office}
-- Phone: ${phone}, ${phone2}
+- Phone: ${phone}
 - Email: ${email}
 - Website: ${SITE.url}
 `;

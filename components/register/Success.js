@@ -19,7 +19,7 @@ export default function Success({ form, result, method, onRestart }) {
         <h1 tabIndex={-1}>{DEMO ? 'This is what you will see.' : 'Your shop is created.'}</h1>
         <p>
           {DEMO
-            ? <>Online registration is not switched on yet, so <b>no shop was created</b> and your details were not saved or sent. To list your shop now, call {SITE.contact.phone} or {SITE.contact.phone2}.</>
+            ? <>Online registration is not switched on yet, so <b>no shop was created</b> and your details were not saved or sent. To list your shop now, call {SITE.contact.phone}.</>
             : 'Our admin team will connect with you soon to verify your details. Your shop goes live for customers once it is verified.'}
         </p>
       </div>
